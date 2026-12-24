@@ -1,0 +1,33 @@
+# virtuelno okruzenje
+.venv/
+venv/
+
+# tajni kljuc i promenljive okruzenja
+token.txt
+.env
+
+# Python privremeni fajlovi
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# PyCharm / VS Code
+.idea/
+.vscode/
+
+# kes sa interneta
+.cache/
+
+# veliki model (GitHub ne prima fajlove vece od 100 MB)
+weights/sam2.1_b.pt
+# osnovni YOLO modeli koji se sami preuzimaju
+yolo*.pt
+
+# katalog, indeks, podaci za trening i rezultati
+data/
+training-data/
+results/
+runs/
+
+# test slike
+test_data/

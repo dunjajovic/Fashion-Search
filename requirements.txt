@@ -1,0 +1,21 @@
+# PyTorch instalirajte PRVO, posebno, po uputstvu sa https://pytorch.org (CPU ili CUDA verzija)
+torch>=2.1
+torchvision>=0.16
+
+# modeli
+ultralytics>=8.3.50        # YOLO + SAM 2
+transformers>=4.40,<5      # FashionCLIP
+faiss-cpu>=1.7.4
+
+# server
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9    # prihvatanje uploada slike
+
+# ostalo
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10.0
+requests>=2.31
+serpapi>=1.0
+tqdm>=4.66

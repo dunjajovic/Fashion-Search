@@ -157,7 +157,7 @@ def merge_split_items(dets, masks):
 
 def clean_detections(image_shape, dets, masks, gap_ratio: float = 0.01):
     dets, masks = merge_same_items(image_shape, dets, masks, gap_ratio=gap_ratio)
-    if any(m is None for m in masks):   # bez SAM 2 nema maski za ostale korake
+    if any(m is None for m in masks):
         return dets, masks
     dets, masks = remove_contained_parts(dets, masks)
     return merge_split_items(dets, masks)

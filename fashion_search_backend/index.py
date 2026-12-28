@@ -118,7 +118,11 @@ class CatalogIndex:
 
         self.index = faiss.deserialize_index(np.frombuffer((d / "catalog.faiss").read_bytes(), dtype=np.uint8))
         meta = json.loads((d / "meta.json").read_text(encoding="utf-8"))
-        self.root = Path(catalog_root) if catalog_root else Path(meta["root"])
+
+        self.root = Path(meta["root"])
+        if not self.root.exists() and catalog_root:
+            self.root = Path(catalog_root)
+
         self.items = meta["items"]
 
     def __len__(self) -> int:

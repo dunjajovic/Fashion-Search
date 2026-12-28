@@ -9,7 +9,7 @@ import cv2
 from fashion_search_backend.detector import ClothingDetector
 from fashion_search_backend.utils import decode_image
 
-img_bytes = (ROOT / "test_data" / "example8.png").read_bytes()
+img_bytes = (ROOT / "test_data" / "examples" / "example8.png").read_bytes()
 img = decode_image(img_bytes)
 
 detektovano = ClothingDetector(str(ROOT / "weights" / "clothing.pt")).detect(img)

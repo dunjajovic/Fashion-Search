@@ -18,10 +18,8 @@ __pycache__/
 # kes sa interneta
 .cache/
 
-# veliki model (GitHub ne prima fajlove vece od 100 MB)
-weights/sam2.1_b.pt
-# osnovni YOLO modeli koji se sami preuzimaju
-yolo*.pt
+# modeli
+*.pt
 
 # katalog, indeks, podaci za trening i rezultati
 data/

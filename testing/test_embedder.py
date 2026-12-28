@@ -7,7 +7,7 @@ sys.path.insert(0, str(ROOT))
 from fashion_search_backend.embedder import FashionEmbedder
 from fashion_search_backend.utils import bgr_to_pil, decode_image
 
-img = decode_image((ROOT / "test_data" / "example8.png").read_bytes())
+img = decode_image((ROOT / "test_data" / "examples" / "example8.png").read_bytes())
 img = bgr_to_pil(img)
 
 img2 = decode_image((ROOT / "test_data" / "isecak_2.png").read_bytes())

@@ -11,7 +11,7 @@ from fashion_search_backend.segmenter import Segmenter, masked_crop
 from fashion_search_backend.utils import decode_image
 from fashion_search_backend.merge import clean_detections
 
-img = decode_image((ROOT / "test_data" / "example7.png").read_bytes())
+img = decode_image((ROOT / "test_data" / "examples" / "example7.png").read_bytes())
 dets = ClothingDetector(str(ROOT / "weights" / "clothing.pt")).detect(img)
 masks = Segmenter(str(ROOT / "weights" / "sam2.1_b.pt")).segment(img, [d.box for d in dets])
 
